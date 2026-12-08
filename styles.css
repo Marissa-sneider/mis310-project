@@ -721,4 +721,25 @@ footer {
 .game-feedback button:focus {
     outline: 3px solid var(--sandstone);
     outline-offset: 3px;
+
+}
+.game-feedback fieldset {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+}
+
+.game-feedback fieldset legend {
+    width: 100%;
+}
+
+.game-feedback fieldset .choice {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+}
+
+.game-feedback .choice input {
+    flex-shrink: 0;
 }

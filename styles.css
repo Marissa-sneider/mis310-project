@@ -657,10 +657,10 @@ footer {
 
 }
 /* GAME FEEDBACK FORM */
-
 .game-feedback {
     background-color: var(--blue);
-    color: #FFFFFF;
+    color: #202020;
+
     padding: 60px 10%;
     margin-top: 50px;
 }

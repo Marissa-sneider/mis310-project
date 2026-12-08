@@ -763,3 +763,109 @@ footer {
         gap: 15px;
     }
 }
+/* MOVIE FEEDBACK FORM */
+
+.movie-feedback {
+    background-color: var(--rose);
+    color: #202020;
+    padding: 60px 10%;
+    margin-top: 50px;
+}
+
+.movie-feedback h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.movie-feedback p {
+    margin-bottom: 30px;
+}
+
+.movie-feedback form {
+    max-width: 750px;
+}
+
+.movie-feedback h2,
+.movie-feedback p,
+.movie-feedback label,
+.movie-feedback legend {
+    color: #202020;
+}
+
+.movie-feedback label {
+    display: block;
+    margin: 12px 0 8px;
+}
+
+.movie-feedback input[type="text"],
+.movie-feedback textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--text);
+    font-family: inherit;
+    margin-bottom: 20px;
+}
+
+.movie-feedback fieldset {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+    border: 1px solid #202020;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.movie-feedback fieldset legend {
+    width: 100%;
+}
+
+.movie-feedback fieldset .choice {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+}
+
+.movie-feedback .choice input {
+    flex-shrink: 0;
+}
+
+.movie-feedback button {
+    background-color: var(--ivory);
+    color: var(--text);
+    border: 2px solid var(--text);
+    border-radius: 6px;
+    padding: 13px 25px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.movie-feedback button:hover {
+    background-color: var(--sage);
+}
+
+.movie-feedback input:focus,
+.movie-feedback textarea:focus,
+.movie-feedback button:focus {
+    outline: 3px solid var(--blue);
+    outline-offset: 3px;
+}
+
+/* MOBILE MOVIE FORM LAYOUT */
+
+@media (max-width: 700px) {
+    .movie-feedback {
+        padding: 40px 7%;
+    }
+
+    .movie-feedback h2 {
+        font-size: 30px;
+    }
+
+    .movie-feedback fieldset {
+        gap: 15px;
+    }
+}

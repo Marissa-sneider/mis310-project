@@ -317,7 +317,87 @@
             </p>
 
          </section>
+         <!-- MOVIE FEEDBACK -->
 
+         <section class="movie-feedback"
+                  aria-labelledby="movie-feedback-heading">
+
+            <h2 id="movie-feedback-heading">Share Your Favorites</h2>
+
+            <p>
+               What is your favorite movie?
+               Tell us what stands out to you about its visual design!
+            </p>
+            <form method="post"
+      action="https://miswebapps.uncw.edu/mis310/form-submit.aspx">
+<label for="favorite-movie">What is your favorite movie?</label>
+
+<input type="text"
+       id="favorite-movie"
+       name="favorite-movie"
+       required>
+       <fieldset>
+   <legend>What do you like most about its visual design?</legend>
+
+   <label class="choice">
+      <input type="checkbox" name="visuals" value="Color">
+      Color and atmosphere
+   </label>
+
+   <label class="choice">
+      <input type="checkbox" name="visuals" value="Lighting">
+      Lighting and shadows
+   </label>
+
+   <label class="choice">
+      <input type="checkbox" name="visuals" value="Camera">
+      Camera angles and shots
+   </label>
+
+   <label class="choice">
+      <input type="checkbox" name="visuals" value="Environment">
+      Sets and environments
+   </label>
+
+   <label class="choice">
+      <input type="checkbox" name="visuals" value="Characters">
+      Character design and costumes
+   </label>
+
+   <label class="choice">
+      <input type="checkbox" name="visuals" value="Effects">
+      Special effects and animation
+   </label>
+</fieldset>
+<label for="movie-experience">
+   What stands out to you visually about this movie?
+</label>
+
+<textarea id="movie-experience"
+          name="movie-experience"
+          rows="4"></textarea>
+          <fieldset>
+   <legend>Would you recommend this movie?</legend>
+
+   <label class="choice">
+      <input type="radio" name="recommend" value="Yes" required>
+      Yes
+   </label>
+
+   <label class="choice">
+      <input type="radio" name="recommend" value="No">
+      No
+   </label>
+
+   <label class="choice">
+      <input type="radio" name="recommend" value="Maybe">
+      Maybe
+   </label>
+</fieldset>
+<button type="submit">Submit Movie Feedback</button>
+</form>
+
+         </section>
       </main>
 
    </body>

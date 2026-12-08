@@ -693,7 +693,11 @@ footer {
 }
 
 .game-feedback fieldset {
-    border: 1px solid rgba(255, 255, 255, 0.7);
+    borde.game-feedback fieldset {
+    border: 1px solid #202020;
+    padding: 20px;
+    margin-bottom: 25px;
+    r: 1px solid rgba(255, 255, 255, 0.7);
     padding: 20px;
     margin-bottom: 25px;
 }

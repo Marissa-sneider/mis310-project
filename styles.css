@@ -656,3 +656,69 @@ footer {
     }
 
 }
+/* GAME FEEDBACK FORM */
+
+.game-feedback {
+    background-color: var(--blue);
+    color: #FFFFFF;
+    padding: 60px 10%;
+    margin-top: 50px;
+}
+
+.game-feedback h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.game-feedback p {
+    margin-bottom: 30px;
+}
+
+.game-feedback form {
+    max-width: 750px;
+}
+
+.game-feedback label {
+    display: block;
+    margin: 12px 0 8px;
+}
+
+.game-feedback input[type="text"],
+.game-feedback textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--text);
+    font-family: inherit;
+    margin-bottom: 20px;
+}
+
+.game-feedback fieldset {
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.game-feedback fieldset label {
+    display: inline-block;
+    margin: 8px 15px 8px 5px;
+}
+
+.game-feedback button {
+    background-color: var(--ivory);
+    color: var(--text);
+    border: none;
+    padding: 13px 25px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.game-feedback button:hover {
+    background-color: var(--sage);
+}
+
+.game-feedback input:focus,
+.game-feedback textarea:focus,
+.game-feedback button:focus {
+    outline: 3px solid var(--sandstone);
+    outline-offset: 3px;
+}

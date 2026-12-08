@@ -52,22 +52,31 @@
    placeholder="Enter a game title..."
    required>
    <fieldset>
-   <legend>What do you like most about the game's visuals?</legend>
 
-   <input type="checkbox" id="game-color" name="visuals" value="Color">
-   <label for="game-color">Color and atmosphere</label>
+   <label class="choice">
+   <input type="checkbox" name="visuals" value="Color">
+   Color and atmosphere
+</label>
 
-   <input type="checkbox" id="game-lighting" name="visuals" value="Lighting">
-   <label for="game-lighting">Lighting and shadows</label>
+<label class="choice">
+   <input type="checkbox" name="visuals" value="Lighting">
+   Lighting and shadows
+</label>
 
-   <input type="checkbox" id="game-environment" name="visuals" value="Environment">
-   <label for="game-environment">World and environment design</label>
+<label class="choice">
+   <input type="checkbox" name="visuals" value="Environment">
+   World and environment design
+</label>
 
-   <input type="checkbox" id="game-characters" name="visuals" value="Character design">
-   <label for="game-characters">Character design</label>
+<label class="choice">
+   <input type="checkbox" name="visuals" value="Character design">
+   Character design
+</label>
 
-   <input type="checkbox" id="game-animation" name="visuals" value="Animation">
-   <label for="game-animation">Animation and movement</label>
+<label class="choice">
+   <input type="checkbox" name="visuals" value="Animation">
+   Animation and movement
+</label>
 
 </fieldset>
 <label for="game-experience">
@@ -82,15 +91,21 @@
    <fieldset>
    <legend>Would you recommend this game to someone else?</legend>
 
-   <input type="radio" id="recommend-yes" name="recommend" value="Yes" required>
-   <label for="recommend-yes">Yes</label>
+  <label class="choice">
+   <input type="radio" name="recommend" value="Yes" required>
+   Yes
+</label>
 
-   <input type="radio" id="recommend-no" name="recommend" value="No">
-   <label for="recommend-no">No</label>
+<label class="choice">
+   <input type="radio" name="recommend" value="No">
+   No
+</label>
 
-   <input type="radio" id="recommend-maybe" name="recommend" value="Maybe">
-   <label for="recommend-maybe">Maybe</label>
-
+<label class="choice">
+   <input type="radio" name="recommend" value="Maybe">
+   Maybe
+   
+</label>
 </fieldset>
 <button type="submit">Submit Feedback</button>
    </form>

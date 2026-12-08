@@ -509,3 +509,150 @@ figcaption,
         padding: 25px;
     }
 }
+
+/* ART PAGE */
+
+/* Introduction */
+.art-intro {
+    background-color: #F5F0E6;
+    padding: 85px 12%;
+    text-align: center;
+}
+
+.art-intro h2,
+.art-ending h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+}
+
+.art-intro p {
+    max-width: 850px;
+    margin: 0 auto 18px;
+    line-height: 1.8;
+}
+
+
+/* Shared styling for the four sections */
+.art-section {
+    padding: 90px 12%;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+}
+
+.art-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.art-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    margin-bottom: 12px;
+}
+
+.art-section h3 {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.art-section p {
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+
+/* Individual section colors */
+.color-section {
+    background-color: #A7B89C;
+    color: #3F3A36;
+}
+
+.lighting-section {
+    background-color: #6D8CA6;
+    color: #F5F0E6;
+}
+
+.composition-section {
+    background-color: #D9A7A7;
+    color: #3F3A36;
+}
+
+.environment-section {
+    background-color: #D2B48C;
+    color: #3F3A36;
+}
+
+
+/* Small section labels */
+.section-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+
+/* Research fact inside color section */
+.art-fact {
+    border-left: 4px solid #3F3A36;
+    padding: 15px 20px;
+    margin-top: 30px;
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.art-fact strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+}
+
+.art-fact p {
+    margin: 10px 0 0;
+}
+
+
+/* Closing section */
+.art-ending {
+    background-color: #F5F0E6;
+    padding: 85px 12%;
+    text-align: center;
+}
+
+.art-ending p {
+    max-width: 850px;
+    margin: 0 auto 20px;
+    line-height: 1.8;
+}
+
+
+/* Footer */
+footer {
+    background-color: #3F3A36;
+    color: #F5F0E6;
+    padding: 25px;
+    text-align: center;
+}
+
+
+/* Mobile layout */
+@media (max-width: 700px) {
+
+    .art-intro,
+    .art-ending {
+        padding: 55px 8%;
+    }
+
+    .art-section {
+        padding: 60px 8%;
+        min-height: auto;
+    }
+
+    .art-section h2,
+    .art-intro h2,
+    .art-ending h2 {
+        font-size: 2rem;
+    }
+
+}

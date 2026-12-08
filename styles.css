@@ -656,11 +656,12 @@ footer {
     }
 
 }
+
 /* GAME FEEDBACK FORM */
+
 .game-feedback {
     background-color: var(--blue);
     color: #202020;
-
     padding: 60px 10%;
     margin-top: 50px;
 }
@@ -678,6 +679,13 @@ footer {
     max-width: 750px;
 }
 
+.game-feedback h2,
+.game-feedback p,
+.game-feedback label,
+.game-feedback legend {
+    color: #202020;
+}
+
 .game-feedback label {
     display: block;
     margin: 12px 0 8px;
@@ -693,44 +701,12 @@ footer {
 }
 
 .game-feedback fieldset {
-    borde.game-feedback fieldset {
-    border: 1px solid #202020;
-    padding: 20px;
-    margin-bottom: 25px;
-    r: 1px solid rgba(255, 255, 255, 0.7);
-    padding: 20px;
-    margin-bottom: 25px;
-}
-
-.game-feedback fieldset label {
-    display: inline-block;
-    margin: 8px 15px 8px 5px;
-}
-
-.game-feedback button {
-    background-color: var(--ivory);
-    color: var(--text);
-    border: none;
-    padding: 13px 25px;
-    font-family: inherit;
-    cursor: pointer;
-}
-
-.game-feedback button:hover {
-    background-color: var(--sage);
-}
-
-.game-feedback input:focus,
-.game-feedback textarea:focus,
-.game-feedback button:focus {
-    outline: 3px solid var(--sandstone);
-    outline-offset: 3px;
-
-}
-.game-feedback fieldset {
     display: flex;
     flex-wrap: wrap;
     gap: 15px 25px;
+    border: 1px solid #202020;
+    padding: 20px;
+    margin-bottom: 25px;
 }
 
 .game-feedback fieldset legend {
@@ -747,11 +723,43 @@ footer {
 .game-feedback .choice input {
     flex-shrink: 0;
 }
-.game-feedback,
-.game-feedback h2,
-.game-feedback p,
-.game-feedback label,
-.game-feedback legend,
-.game-feedback form {
-    color: #202020 !important;
+
+.game-feedback button {
+    background-color: var(--ivory);
+    color: var(--text);
+    border: 2px solid var(--text);
+    border-radius: 6px;
+    padding: 13px 25px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.game-feedback button:hover {
+    background-color: var(--sage);
+}
+
+.game-feedback input:focus,
+.game-feedback textarea:focus,
+.game-feedback button:focus {
+    outline: 3px solid var(--sandstone);
+    outline-offset: 3px;
+}
+
+/* MOBILE FORM LAYOUT */
+
+@media (max-width: 700px) {
+    .game-feedback {
+        padding: 40px 7%;
+    }
+
+    .game-feedback h2 {
+        font-size: 30px;
+    }
+
+    .game-feedback fieldset {
+        gap: 15px;
+    }
 }

@@ -747,3 +747,11 @@ footer {
 .game-feedback .choice input {
     flex-shrink: 0;
 }
+.game-feedback,
+.game-feedback h2,
+.game-feedback p,
+.game-feedback label,
+.game-feedback legend,
+.game-feedback form {
+    color: #202020 !important;
+}

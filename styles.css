@@ -1117,67 +1117,73 @@ footer {
 
 /* Feedback section */
 
-.movie-feedback {
-    max-width: 800px;
-    margin: 70px auto 40px;
-    padding: 40px;
-    background-color: var(--ivory);
-    border: 1px solid rgba(63, 58, 54, 0.2);
-}
+/* ========================================
+   MOVIE FEEDBACK FORM - SIMPLE FIX
+======================================== */
 
-.movie-feedback h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 2rem;
-    margin-bottom: 15px;
-}
+/* Keep the original survey placement */
 
-.movie-feedback p {
-    font-family: 'Montserrat', sans-serif;
-    line-height: 1.7;
-}
-
-.movie-feedback label {
+.movie-feedback fieldset {
     display: block;
-    margin: 18px 0 8px;
+    margin: 25px 0;
+    padding: 20px;
+    border: 1px solid #A7B89C;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+}
+
+.movie-feedback legend {
+    padding: 0 8px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #3F3A36;
+}
+
+/* Make each option easier to see */
+
+.movie-feedback label.choice {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 10px 0;
+    padding: 8px 10px;
+    color: #3F3A36;
     font-family: 'Montserrat', sans-serif;
     font-size: 0.9rem;
-    font-weight: 600;
-}
-
-.movie-feedback input,
-.movie-feedback textarea,
-.movie-feedback select {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid rgba(63, 58, 54, 0.35);
-    border-radius: 3px;
-    background-color: white;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 0.9rem;
-}
-
-.movie-feedback textarea {
-    min-height: 120px;
-    resize: vertical;
-}
-
-.movie-feedback button {
-    margin-top: 20px;
-    padding: 12px 25px;
-    border: none;
-    background-color: var(--blue);
-    color: white;
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 600;
-    letter-spacing: 1px;
+    font-weight: 500;
     cursor: pointer;
-    transition: background-color 0.2s ease;
 }
 
-.movie-feedback button:hover {
-    background-color: var(--text);
+/* Fix checkbox and radio button sizing */
+
+.movie-feedback input[type="checkbox"],
+.movie-feedback input[type="radio"] {
+    appearance: auto;
+    display: inline-block;
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    padding: 0;
+    accent-color: #6D8CA6;
+    cursor: pointer;
 }
 
+/* Subtle hover effect */
+
+.movie-feedback label.choice:hover {
+    background-color: #F5F0E6;
+    border-radius: 4px;
+}
+
+/* Keep text fields full width */
+
+.movie-feedback input[type="text"],
+.movie-feedback textarea {
+    width: 100%;
+    box-sizing: border-box;
+}
 /* Responsive layout for tablets and phones */
 
 @media (max-width: 768px) {

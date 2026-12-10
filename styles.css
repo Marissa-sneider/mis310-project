@@ -876,3 +876,23 @@ footer {
         gap: 15px;
     }
 }
+/* MAGAZINE DECORATIVE DETAILS */
+
+.decorative-star {
+    color: var(--rose);
+    font-size: 24px;
+    display: inline-block;
+    line-height: 1;
+}
+
+.decorative-star.small {
+    font-size: 16px;
+}
+
+.decorative-star.blue {
+    color: var(--blue);
+}
+
+.decorative-star.sage {
+    color: var(--sage);
+}

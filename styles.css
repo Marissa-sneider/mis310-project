@@ -1414,3 +1414,31 @@ footer {
         max-height: 350px;
     }
 }
+/* Learn More JavaScript interaction */
+
+.hidden {
+    display: none;
+}
+
+#learn-more-button {
+    background-color: var(--sage);
+    color: var(--text-color);
+    border: none;
+    padding: 12px 20px;
+    font-family: 'Montserrat', sans-serif;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#learn-more-button:hover {
+    background-color: var(--blue);
+    color: white;
+}
+
+#extra-information {
+    margin-top: 20px;
+    line-height: 1.8;
+}
+.hidden {
+    display: none !important;
+}

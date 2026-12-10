@@ -1344,3 +1344,73 @@ footer {
         padding: 50px 7%;
     }
 }
+
+/* ========================================
+   GAMES PAGE IMAGES
+======================================== */
+
+/* Main image container */
+
+.game-image {
+    width: 100%;
+    max-width: 950px;
+    margin: 35px auto;
+}
+
+/* Image appearance */
+
+.game-image img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 3px;
+}
+
+/* Optional image captions */
+
+.game-image figcaption {
+    font-size: 13px;
+    color: var(--muted-text);
+    margin-top: 10px;
+    line-height: 1.6;
+    text-align: left;
+}
+
+/* If you use two images together */
+
+.game-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 35px 0;
+}
+
+.game-gallery figure {
+    margin: 0;
+}
+
+.game-gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+/* Mobile image layout */
+
+@media (max-width: 700px) {
+    .game-image img {
+        height: 250px;
+    }
+
+    .game-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .game-gallery img {
+        height: auto;
+        max-height: 350px;
+    }
+}

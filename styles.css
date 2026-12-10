@@ -156,6 +156,10 @@ nav a:hover {
     padding: 85px 9%;
     background-color: var(--ivory);
 }
+.intro-section.alternate-mood {
+    background-color: var(--blue);
+    color: var(--ivory);
+}
 
 .intro-heading h2,
 .element-heading h2,

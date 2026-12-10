@@ -896,3 +896,343 @@ footer {
 .decorative-star.sage {
     color: var(--sage);
 }
+/* OPEN-CORNER MAGAZINE FRAMES */
+
+.editorial-frame {
+    position: relative;
+    padding: 25px;
+}
+
+.editorial-frame::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 35px;
+    height: 35px;
+    border-top: 1px solid var(--rose);
+    border-left: 1px solid var(--rose);
+}
+
+.editorial-frame::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 35px;
+    height: 35px;
+    border-bottom: 1px solid var(--blue);
+    border-right: 1px solid var(--blue);
+}
+/* ========================================
+   MOVIES PAGE
+   MAGAZINE / EDITORIAL STYLE
+======================================== */
+
+/* Main page layout */
+
+.movies-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 5%;
+    color: var(--text);
+}
+
+/* Intro section */
+
+.movies-intro {
+    text-align: center;
+    padding: 70px 20px 60px;
+    margin-bottom: 45px;
+    border-bottom: 1px solid rgba(63, 58, 54, 0.25);
+}
+
+.movie-eyebrow {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 18px;
+}
+
+.movies-intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 600;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    color: var(--text);
+}
+
+.movie-intro-caption {
+    max-width: 650px;
+    margin: 0 auto;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+/* Individual movie sections */
+
+.movie-section {
+    padding: 55px;
+    margin: 55px 0;
+    border-radius: 4px;
+}
+
+.coraline-section {
+    background-color: rgba(217, 167, 167, 0.22);
+    border-left: 6px solid var(--rose);
+}
+
+.knives-section {
+    background-color: rgba(167, 184, 156, 0.25);
+    border-left: 6px solid var(--sage);
+}
+
+.resident-section {
+    background-color: rgba(109, 140, 166, 0.18);
+    border-left: 6px solid var(--blue);
+}
+
+/* Movie headings */
+
+.movie-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.movie-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: var(--blue);
+    opacity: 0.8;
+}
+
+.movie-section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 600;
+    margin: 0;
+    color: var(--text);
+}
+
+.movie-subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 8px;
+    opacity: 0.75;
+}
+
+/* Movie image galleries */
+
+.movie-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin: 30px 0;
+}
+
+.movie-gallery img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 3px;
+    transition: transform 0.3s ease;
+}
+
+.movie-gallery img:hover {
+    transform: scale(1.02);
+}
+
+/* Main featured images */
+
+.featured-movie-image {
+    margin: 35px 0;
+}
+
+.featured-movie-image img {
+    display: block;
+    width: 100%;
+    max-height: 550px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+/* Movie descriptions */
+
+.movie-text-block {
+    max-width: 850px;
+    margin: 30px auto;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.9;
+}
+
+.movie-text-block p {
+    margin-bottom: 18px;
+}
+
+.movie-text-block h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.7rem;
+    margin: 30px 0 12px;
+    color: var(--text);
+}
+
+/* Video section */
+
+.movie-video-section {
+    margin: 45px 0 20px;
+}
+
+.movie-video-section h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.7rem;
+    margin-bottom: 18px;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background-color: var(--text);
+}
+
+.video-container iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+    border: none;
+}
+
+/* Feedback section */
+
+.movie-feedback {
+    max-width: 800px;
+    margin: 70px auto 40px;
+    padding: 40px;
+    background-color: var(--ivory);
+    border: 1px solid rgba(63, 58, 54, 0.2);
+}
+
+.movie-feedback h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.movie-feedback p {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.7;
+}
+
+.movie-feedback label {
+    display: block;
+    margin: 18px 0 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.movie-feedback input,
+.movie-feedback textarea,
+.movie-feedback select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid rgba(63, 58, 54, 0.35);
+    border-radius: 3px;
+    background-color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+}
+
+.movie-feedback textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.movie-feedback button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background-color: var(--blue);
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.movie-feedback button:hover {
+    background-color: var(--text);
+}
+
+/* Responsive layout for tablets and phones */
+
+@media (max-width: 768px) {
+
+    .movies-page {
+        padding: 20px 4%;
+    }
+
+    .movies-intro {
+        padding: 45px 10px;
+    }
+
+    .movie-section {
+        padding: 30px 20px;
+        margin: 35px 0;
+    }
+
+    .movie-section-heading {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .movie-number {
+        font-size: 2.2rem;
+    }
+
+    .movie-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .movie-gallery img {
+        height: auto;
+        max-height: 350px;
+    }
+
+    .movie-feedback {
+        padding: 25px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .movie-section {
+        padding: 25px 15px;
+    }
+
+    .movie-section-heading h2 {
+        font-size: 1.8rem;
+    }
+
+    .movie-number {
+        font-size: 1.8rem;
+    }
+
+    .movie-intro-caption {
+        font-size: 0.9rem;
+    }
+}

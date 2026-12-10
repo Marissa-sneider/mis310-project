@@ -1242,3 +1242,105 @@ footer {
         font-size: 0.9rem;
     }
 }
+/* ========================================
+   GAMES PAGE
+   MAGAZINE / EDITORIAL STYLE
+======================================== */
+
+.games-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 5%;
+}
+
+.games-intro {
+    text-align: center;
+    padding: 70px 20px 60px;
+    margin-bottom: 45px;
+    border-bottom: 1px solid rgba(63, 58, 54, 0.25);
+}
+
+.games-intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    line-height: 1.1;
+}
+
+.game-eyebrow {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--blue);
+}
+
+.game-section {
+    padding: 55px;
+    margin: 55px 0;
+    border-radius: 4px;
+}
+
+.tlou-section {
+    background-color: rgba(217, 167, 167, 0.22);
+    border-left: 6px solid var(--rose);
+}
+
+.resident-section {
+    background-color: rgba(167, 184, 156, 0.25);
+    border-left: 6px solid var(--sage);
+}
+
+.life-section {
+    background-color: rgba(109, 140, 166, 0.18);
+    border-left: 6px solid var(--blue);
+}
+
+.yellow-section {
+    background-color: rgba(210, 180, 140, 0.25);
+    border-left: 6px solid #D6B52C;
+}
+
+.game-section h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-top: 0;
+}
+
+.game-section h3 {
+    font-size: 1.7rem;
+    margin-top: 30px;
+}
+
+.game-text {
+    max-width: 850px;
+    margin: 25px auto;
+    line-height: 1.9;
+}
+
+.game-ending {
+    text-align: center;
+    padding: 75px 10%;
+    background-color: var(--sage);
+}
+
+.game-ending h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+@media (max-width: 700px) {
+    .games-page {
+        padding: 20px 4%;
+    }
+
+    .games-intro {
+        padding: 45px 10px;
+    }
+
+    .game-section {
+        padding: 30px 20px;
+        margin: 35px 0;
+    }
+
+    .game-ending {
+        padding: 50px 7%;
+    }
+}
